@@ -1,0 +1,18 @@
+{
+  "name": "paid-media-agents",
+  "description": "Nine specialist AI agents covering the daily, weekly and monthly workflows of Paid Social, Paid Search and PPC managers: account auditing, search term review, creative fatigue, competitor intel, creative generation, audience overlap, budget pacing, landing page CRO and reporting.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Olayinka Alawode",
+    "email": "alawodeolayinka92@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "paid-media",
+    "ppc",
+    "google-ads",
+    "meta-ads",
+    "marketing-automation",
+    "ai-agents"
+  ]
+}

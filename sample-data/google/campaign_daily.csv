@@ -1,0 +1,361 @@
+date,platform,campaign,status,impressions,clicks,cost,conversions,conversion_value
+2026-04-28,Google Ads,Search - Brand,Enabled,438,76,39.13,7,479.74
+2026-04-28,Google Ads,Search - Generic,Enabled,1182,75,113.24,2,118.75
+2026-04-28,Google Ads,Performance Max,Enabled,1424,84,70.07,3,197.7
+2026-04-28,Google Ads,Search - Competitors,Enabled,98,7,16.99,0,0.0
+2026-04-29,Google Ads,Search - Brand,Enabled,331,72,38.99,6,341.13
+2026-04-29,Google Ads,Search - Generic,Enabled,849,57,96.53,2,139.19
+2026-04-29,Google Ads,Performance Max,Enabled,1150,72,70.51,2,143.18
+2026-04-29,Google Ads,Search - Competitors,Enabled,120,8,18.43,0,0.0
+2026-04-30,Google Ads,Search - Brand,Enabled,419,73,38.9,5,302.8
+2026-04-30,Google Ads,Search - Generic,Enabled,1089,68,107.85,2,120.68
+2026-04-30,Google Ads,Performance Max,Enabled,1220,82,76.11,2,139.17
+2026-04-30,Google Ads,Search - Competitors,Enabled,106,8,16.79,0,0.0
+2026-05-01,Google Ads,Search - Brand,Enabled,391,68,39.73,4,245.24
+2026-05-01,Google Ads,Search - Generic,Enabled,880,65,100.12,2,122.59
+2026-05-01,Google Ads,Performance Max,Enabled,1105,81,72.18,2,120.6
+2026-05-01,Google Ads,Search - Competitors,Enabled,132,8,17.09,0,0.0
+2026-05-02,Google Ads,Search - Brand,Enabled,362,69,36.4,5,279.71
+2026-05-02,Google Ads,Search - Generic,Enabled,705,50,82.28,2,112.54
+2026-05-02,Google Ads,Performance Max,Enabled,899,59,58.09,2,144.43
+2026-05-02,Google Ads,Search - Competitors,Enabled,87,6,13.81,0,0.0
+2026-05-03,Google Ads,Search - Brand,Enabled,368,69,35.95,7,507.62
+2026-05-03,Google Ads,Search - Generic,Enabled,853,50,80.02,2,144.82
+2026-05-03,Google Ads,Performance Max,Enabled,863,58,53.74,1,70.25
+2026-05-03,Google Ads,Search - Competitors,Enabled,91,6,14.51,0,0.0
+2026-05-04,Google Ads,Search - Brand,Enabled,319,67,39.5,5,280.79
+2026-05-04,Google Ads,Search - Generic,Enabled,1146,65,112.94,2,112.77
+2026-05-04,Google Ads,Performance Max,Enabled,1354,78,73.65,2,131.99
+2026-05-04,Google Ads,Search - Competitors,Enabled,110,7,17.15,0,0.0
+2026-05-05,Google Ads,Search - Brand,Enabled,336,74,39.17,7,446.33
+2026-05-05,Google Ads,Search - Generic,Enabled,1176,70,105.37,2,133.53
+2026-05-05,Google Ads,Performance Max,Enabled,1364,77,66.22,2,119.16
+2026-05-05,Google Ads,Search - Competitors,Enabled,141,8,19.46,0,0.0
+2026-05-06,Google Ads,Search - Brand,Enabled,396,77,39.92,6,424.15
+2026-05-06,Google Ads,Search - Generic,Enabled,1282,73,111.46,2,126.94
+2026-05-06,Google Ads,Performance Max,Enabled,1080,74,69.54,3,170.91
+2026-05-06,Google Ads,Search - Competitors,Enabled,110,8,17.65,0,0.0
+2026-05-07,Google Ads,Search - Brand,Enabled,411,72,39.13,7,447.04
+2026-05-07,Google Ads,Search - Generic,Enabled,1231,69,112.59,3,215.16
+2026-05-07,Google Ads,Performance Max,Enabled,1097,79,76.57,2,129.43
+2026-05-07,Google Ads,Search - Competitors,Enabled,142,8,16.97,0,0.0
+2026-05-08,Google Ads,Search - Brand,Enabled,366,68,39.35,7,524.36
+2026-05-08,Google Ads,Search - Generic,Enabled,1101,64,106.17,2,148.75
+2026-05-08,Google Ads,Performance Max,Enabled,1114,78,71.11,2,133.37
+2026-05-08,Google Ads,Search - Competitors,Enabled,137,8,18.01,0,0.0
+2026-05-09,Google Ads,Search - Brand,Enabled,356,62,34.81,4,291.22
+2026-05-09,Google Ads,Search - Generic,Enabled,771,52,84.72,2,133.35
+2026-05-09,Google Ads,Performance Max,Enabled,1049,62,59.77,2,119.55
+2026-05-09,Google Ads,Search - Competitors,Enabled,98,6,14.98,0,0.0
+2026-05-10,Google Ads,Search - Brand,Enabled,263,58,31.97,4,237.05
+2026-05-10,Google Ads,Search - Generic,Enabled,633,46,80.06,2,124.78
+2026-05-10,Google Ads,Performance Max,Enabled,796,55,52.17,2,149.49
+2026-05-10,Google Ads,Search - Competitors,Enabled,98,7,14.84,0,0.0
+2026-05-11,Google Ads,Search - Brand,Enabled,450,75,38.94,7,423.13
+2026-05-11,Google Ads,Search - Generic,Enabled,1083,64,107.2,2,120.56
+2026-05-11,Google Ads,Performance Max,Enabled,1001,72,69.84,2,126.94
+2026-05-11,Google Ads,Search - Competitors,Enabled,113,8,17.2,0,0.0
+2026-05-12,Google Ads,Search - Brand,Enabled,435,70,39.31,5,363.31
+2026-05-12,Google Ads,Search - Generic,Enabled,976,70,113.48,2,115.92
+2026-05-12,Google Ads,Performance Max,Enabled,1013,74,64.78,2,144.43
+2026-05-12,Google Ads,Search - Competitors,Enabled,150,9,19.44,0,0.0
+2026-05-13,Google Ads,Search - Brand,Enabled,425,72,39.54,7,506.04
+2026-05-13,Google Ads,Search - Generic,Enabled,936,68,115.0,2,139.46
+2026-05-13,Google Ads,Performance Max,Enabled,985,70,67.65,2,142.43
+2026-05-13,Google Ads,Search - Competitors,Enabled,122,7,17.16,0,0.0
+2026-05-14,Google Ads,Search - Brand,Enabled,381,68,39.35,7,416.86
+2026-05-14,Google Ads,Search - Generic,Enabled,1007,62,95.0,2,148.68
+2026-05-14,Google Ads,Performance Max,Enabled,1142,72,66.91,3,197.17
+2026-05-14,Google Ads,Search - Competitors,Enabled,120,9,19.58,0,0.0
+2026-05-15,Google Ads,Search - Brand,Enabled,373,76,39.32,6,402.75
+2026-05-15,Google Ads,Search - Generic,Enabled,1007,67,105.24,2,138.35
+2026-05-15,Google Ads,Performance Max,Enabled,988,65,63.02,2,139.68
+2026-05-15,Google Ads,Search - Competitors,Enabled,159,9,18.61,0,0.0
+2026-05-16,Google Ads,Search - Brand,Enabled,342,61,35.76,5,315.84
+2026-05-16,Google Ads,Search - Generic,Enabled,973,56,87.51,2,147.61
+2026-05-16,Google Ads,Performance Max,Enabled,950,64,61.61,2,131.92
+2026-05-16,Google Ads,Search - Competitors,Enabled,94,6,13.77,0,0.0
+2026-05-17,Google Ads,Search - Brand,Enabled,334,63,34.72,6,425.52
+2026-05-17,Google Ads,Search - Generic,Enabled,796,52,78.45,2,123.41
+2026-05-17,Google Ads,Performance Max,Enabled,920,63,59.57,2,117.97
+2026-05-17,Google Ads,Search - Competitors,Enabled,93,6,13.03,0,0.0
+2026-05-18,Google Ads,Search - Brand,Enabled,341,69,39.03,6,359.28
+2026-05-18,Google Ads,Search - Generic,Enabled,1042,73,108.28,3,171.4
+2026-05-18,Google Ads,Performance Max,Enabled,1078,80,68.95,2,112.01
+2026-05-18,Google Ads,Search - Competitors,Enabled,109,7,17.1,0,0.0
+2026-05-19,Google Ads,Search - Brand,Enabled,332,71,39.94,6,416.31
+2026-05-19,Google Ads,Search - Generic,Enabled,940,62,105.1,2,139.75
+2026-05-19,Google Ads,Performance Max,Enabled,1334,80,69.65,2,140.63
+2026-05-19,Google Ads,Search - Competitors,Enabled,132,8,18.08,0,0.0
+2026-05-20,Google Ads,Search - Brand,Enabled,433,73,39.45,5,344.39
+2026-05-20,Google Ads,Search - Generic,Enabled,1155,73,109.33,2,126.63
+2026-05-20,Google Ads,Performance Max,Enabled,1012,74,65.9,2,137.82
+2026-05-20,Google Ads,Search - Competitors,Enabled,127,8,19.28,0,0.0
+2026-05-21,Google Ads,Search - Brand,Enabled,367,68,39.94,6,395.54
+2026-05-21,Google Ads,Search - Generic,Enabled,1178,70,107.17,2,111.16
+2026-05-21,Google Ads,Performance Max,Enabled,1157,73,67.71,2,128.7
+2026-05-21,Google Ads,Search - Competitors,Enabled,126,7,16.66,0,0.0
+2026-05-22,Google Ads,Search - Brand,Enabled,367,69,38.96,5,312.91
+2026-05-22,Google Ads,Search - Generic,Enabled,897,63,98.94,2,140.08
+2026-05-22,Google Ads,Performance Max,Enabled,1518,86,74.65,2,131.58
+2026-05-22,Google Ads,Search - Competitors,Enabled,132,9,19.8,0,0.0
+2026-05-23,Google Ads,Search - Brand,Enabled,409,66,39.03,5,287.62
+2026-05-23,Google Ads,Search - Generic,Enabled,960,57,92.27,2,140.68
+2026-05-23,Google Ads,Performance Max,Enabled,857,60,55.55,1,71.39
+2026-05-23,Google Ads,Search - Competitors,Enabled,144,8,16.72,0,0.0
+2026-05-24,Google Ads,Search - Brand,Enabled,425,70,38.16,7,472.81
+2026-05-24,Google Ads,Search - Generic,Enabled,638,46,77.31,2,114.84
+2026-05-24,Google Ads,Performance Max,Enabled,1049,65,61.42,2,124.82
+2026-05-24,Google Ads,Search - Competitors,Enabled,97,7,14.42,0,0.0
+2026-05-25,Google Ads,Search - Brand,Enabled,345,70,39.79,6,418.06
+2026-05-25,Google Ads,Search - Generic,Enabled,1039,74,114.77,2,129.34
+2026-05-25,Google Ads,Performance Max,Enabled,1225,74,69.1,2,143.23
+2026-05-25,Google Ads,Search - Competitors,Enabled,116,7,16.51,0,0.0
+2026-05-26,Google Ads,Search - Brand,Enabled,456,78,39.82,6,425.74
+2026-05-26,Google Ads,Search - Generic,Enabled,854,59,101.65,2,110.41
+2026-05-26,Google Ads,Performance Max,Enabled,1296,90,76.27,3,210.49
+2026-05-26,Google Ads,Search - Competitors,Enabled,123,8,18.69,0,0.0
+2026-05-27,Google Ads,Search - Brand,Enabled,354,69,39.17,6,393.71
+2026-05-27,Google Ads,Search - Generic,Enabled,1006,62,103.44,2,120.84
+2026-05-27,Google Ads,Performance Max,Enabled,1325,78,66.52,2,131.43
+2026-05-27,Google Ads,Search - Competitors,Enabled,151,9,18.94,0,0.0
+2026-05-28,Google Ads,Search - Brand,Enabled,421,70,39.14,5,297.75
+2026-05-28,Google Ads,Search - Generic,Enabled,1004,66,98.27,2,148.97
+2026-05-28,Google Ads,Performance Max,Enabled,1321,76,70.75,3,194.45
+2026-05-28,Google Ads,Search - Competitors,Enabled,139,9,19.34,0,0.0
+2026-05-29,Google Ads,Search - Brand,Enabled,315,66,39.37,5,282.41
+2026-05-29,Google Ads,Search - Generic,Enabled,1241,72,107.72,2,122.15
+2026-05-29,Google Ads,Performance Max,Enabled,1294,91,76.91,3,212.44
+2026-05-29,Google Ads,Search - Competitors,Enabled,124,8,17.01,0,0.0
+2026-05-30,Google Ads,Search - Brand,Enabled,376,74,39.55,7,517.66
+2026-05-30,Google Ads,Search - Generic,Enabled,806,55,84.03,1,58.48
+2026-05-30,Google Ads,Performance Max,Enabled,1015,65,54.44,2,121.65
+2026-05-30,Google Ads,Search - Competitors,Enabled,86,6,14.48,0,0.0
+2026-05-31,Google Ads,Search - Brand,Enabled,325,65,37.92,7,444.52
+2026-05-31,Google Ads,Search - Generic,Enabled,697,51,84.75,2,112.86
+2026-05-31,Google Ads,Performance Max,Enabled,843,59,52.26,2,121.54
+2026-05-31,Google Ads,Search - Competitors,Enabled,86,6,13.32,0,0.0
+2026-06-01,Google Ads,Search - Brand,Enabled,403,75,38.85,6,360.04
+2026-06-01,Google Ads,Search - Generic,Enabled,780,56,96.42,2,148.03
+2026-06-01,Google Ads,Performance Max,Enabled,1374,83,76.99,2,140.25
+2026-06-01,Google Ads,Search - Competitors,Enabled,109,8,17.89,0,0.0
+2026-06-02,Google Ads,Search - Brand,Enabled,387,70,38.91,5,342.01
+2026-06-02,Google Ads,Search - Generic,Enabled,1045,72,112.51,2,147.81
+2026-06-02,Google Ads,Performance Max,Enabled,1263,81,74.39,2,122.93
+2026-06-02,Google Ads,Search - Competitors,Enabled,137,9,19.69,0,0.0
+2026-06-03,Google Ads,Search - Brand,Enabled,390,71,39.03,7,472.56
+2026-06-03,Google Ads,Search - Generic,Enabled,1091,72,110.46,3,191.29
+2026-06-03,Google Ads,Performance Max,Enabled,1154,86,72.78,3,179.36
+2026-06-03,Google Ads,Search - Competitors,Enabled,105,7,16.77,0,0.0
+2026-06-04,Google Ads,Search - Brand,Enabled,338,71,38.94,6,415.99
+2026-06-04,Google Ads,Search - Generic,Enabled,948,68,105.19,3,179.62
+2026-06-04,Google Ads,Performance Max,Enabled,1089,80,70.72,2,145.17
+2026-06-04,Google Ads,Search - Competitors,Enabled,127,9,19.31,0,0.0
+2026-06-05,Google Ads,Search - Brand,Enabled,376,67,39.14,6,449.87
+2026-06-05,Google Ads,Search - Generic,Enabled,1049,69,104.78,2,132.08
+2026-06-05,Google Ads,Performance Max,Enabled,1285,79,70.61,2,137.9
+2026-06-05,Google Ads,Search - Competitors,Enabled,127,9,18.26,0,0.0
+2026-06-06,Google Ads,Search - Brand,Enabled,330,66,38.67,7,522.31
+2026-06-06,Google Ads,Search - Generic,Enabled,922,60,89.17,2,144.79
+2026-06-06,Google Ads,Performance Max,Enabled,1083,71,63.95,2,138.9
+2026-06-06,Google Ads,Search - Competitors,Enabled,103,6,15.02,0,0.0
+2026-06-07,Google Ads,Search - Brand,Enabled,279,59,33.83,6,433.12
+2026-06-07,Google Ads,Search - Generic,Enabled,749,52,81.98,2,144.9
+2026-06-07,Google Ads,Performance Max,Enabled,887,60,50.8,2,149.9
+2026-06-07,Google Ads,Search - Competitors,Enabled,122,7,15.11,0,0.0
+2026-06-08,Google Ads,Search - Brand,Enabled,430,70,39.88,7,426.07
+2026-06-08,Google Ads,Search - Generic,Enabled,1020,67,102.37,2,141.7
+2026-06-08,Google Ads,Performance Max,Enabled,1063,77,65.38,2,119.63
+2026-06-08,Google Ads,Search - Competitors,Enabled,140,9,19.49,0,0.0
+2026-06-09,Google Ads,Search - Brand,Enabled,338,68,39.41,5,319.17
+2026-06-09,Google Ads,Search - Generic,Enabled,914,62,101.76,2,120.0
+2026-06-09,Google Ads,Performance Max,Enabled,1387,87,74.83,2,119.49
+2026-06-09,Google Ads,Search - Competitors,Enabled,106,8,18.26,0,0.0
+2026-06-10,Google Ads,Search - Brand,Enabled,367,74,39.48,7,391.87
+2026-06-10,Google Ads,Search - Generic,Enabled,916,67,107.23,2,141.95
+2026-06-10,Google Ads,Performance Max,Enabled,1195,81,71.5,2,137.11
+2026-06-10,Google Ads,Search - Competitors,Enabled,111,8,18.8,0,0.0
+2026-06-11,Google Ads,Search - Brand,Enabled,374,73,39.33,7,397.62
+2026-06-11,Google Ads,Search - Generic,Enabled,1025,60,100.7,2,131.58
+2026-06-11,Google Ads,Performance Max,Enabled,1146,84,76.6,3,180.42
+2026-06-11,Google Ads,Search - Competitors,Enabled,126,9,19.17,0,0.0
+2026-06-12,Google Ads,Search - Brand,Enabled,298,65,38.97,7,486.39
+2026-06-12,Google Ads,Search - Generic,Enabled,928,66,115.08,2,141.63
+2026-06-12,Google Ads,Performance Max,Enabled,1076,69,63.19,2,136.89
+2026-06-12,Google Ads,Search - Competitors,Enabled,108,8,18.3,0,0.0
+2026-06-13,Google Ads,Search - Brand,Enabled,265,57,33.62,4,225.06
+2026-06-13,Google Ads,Search - Generic,Enabled,900,55,95.03,2,115.59
+2026-06-13,Google Ads,Performance Max,Enabled,1141,74,64.81,2,145.49
+2026-06-13,Google Ads,Search - Competitors,Enabled,87,6,14.19,0,0.0
+2026-06-14,Google Ads,Search - Brand,Enabled,324,60,34.39,4,259.15
+2026-06-14,Google Ads,Search - Generic,Enabled,862,48,82.46,1,63.87
+2026-06-14,Google Ads,Performance Max,Enabled,1123,64,61.05,2,131.78
+2026-06-14,Google Ads,Search - Competitors,Enabled,111,7,15.78,0,0.0
+2026-06-15,Google Ads,Search - Brand,Enabled,362,72,39.6,6,332.56
+2026-06-15,Google Ads,Search - Generic,Enabled,1251,72,111.02,2,112.74
+2026-06-15,Google Ads,Performance Max,Enabled,1432,85,73.71,3,184.71
+2026-06-15,Google Ads,Search - Competitors,Enabled,127,7,16.73,0,0.0
+2026-06-16,Google Ads,Search - Brand,Enabled,365,73,39.01,5,276.49
+2026-06-16,Google Ads,Search - Generic,Enabled,1171,72,111.09,2,112.1
+2026-06-16,Google Ads,Performance Max,Enabled,1158,81,73.38,2,141.12
+2026-06-16,Google Ads,Search - Competitors,Enabled,138,9,18.05,0,0.0
+2026-06-17,Google Ads,Search - Brand,Enabled,357,67,39.43,7,393.52
+2026-06-17,Google Ads,Search - Generic,Enabled,960,66,104.56,2,146.39
+2026-06-17,Google Ads,Performance Max,Enabled,1131,76,64.03,2,121.0
+2026-06-17,Google Ads,Search - Competitors,Enabled,130,8,18.48,0,0.0
+2026-06-18,Google Ads,Search - Brand,Enabled,341,69,38.92,7,476.13
+2026-06-18,Google Ads,Search - Generic,Enabled,1112,66,110.65,2,119.14
+2026-06-18,Google Ads,Performance Max,Enabled,1184,75,67.75,2,127.07
+2026-06-18,Google Ads,Search - Competitors,Enabled,155,9,18.59,0,0.0
+2026-06-19,Google Ads,Search - Brand,Enabled,367,75,38.92,7,462.89
+2026-06-19,Google Ads,Search - Generic,Enabled,1071,66,106.82,2,124.14
+2026-06-19,Google Ads,Performance Max,Enabled,1064,77,72.31,2,148.74
+2026-06-19,Google Ads,Search - Competitors,Enabled,120,8,18.36,0,0.0
+2026-06-20,Google Ads,Search - Brand,Enabled,373,68,35.1,7,465.37
+2026-06-20,Google Ads,Search - Generic,Enabled,751,56,94.73,2,134.54
+2026-06-20,Google Ads,Performance Max,Enabled,992,73,61.2,2,120.7
+2026-06-20,Google Ads,Search - Competitors,Enabled,98,6,14.32,0,0.0
+2026-06-21,Google Ads,Search - Brand,Enabled,397,67,37.55,6,333.68
+2026-06-21,Google Ads,Search - Generic,Enabled,899,57,88.13,2,124.8
+2026-06-21,Google Ads,Performance Max,Enabled,934,62,58.48,1,56.05
+2026-06-21,Google Ads,Search - Competitors,Enabled,87,6,13.41,0,0.0
+2026-06-22,Google Ads,Search - Brand,Enabled,345,71,39.13,5,317.99
+2026-06-22,Google Ads,Search - Generic,Enabled,942,61,100.45,2,111.82
+2026-06-22,Google Ads,Performance Max,Enabled,1341,74,68.53,2,118.45
+2026-06-22,Google Ads,Search - Competitors,Enabled,129,8,16.69,0,0.0
+2026-06-23,Google Ads,Search - Brand,Enabled,384,73,39.64,7,497.87
+2026-06-23,Google Ads,Search - Generic,Enabled,1002,56,96.01,1,73.42
+2026-06-23,Google Ads,Performance Max,Enabled,1233,82,75.07,3,190.06
+2026-06-23,Google Ads,Search - Competitors,Enabled,130,8,16.61,0,0.0
+2026-06-24,Google Ads,Search - Brand,Enabled,313,66,38.91,5,333.89
+2026-06-24,Google Ads,Search - Generic,Enabled,1094,67,105.5,2,123.32
+2026-06-24,Google Ads,Performance Max,Enabled,1256,72,65.35,2,146.24
+2026-06-24,Google Ads,Search - Competitors,Enabled,112,8,17.46,0,0.0
+2026-06-25,Google Ads,Search - Brand,Enabled,364,75,39.52,7,409.8
+2026-06-25,Google Ads,Search - Generic,Enabled,984,69,110.73,2,127.96
+2026-06-25,Google Ads,Performance Max,Enabled,1225,83,75.94,2,144.57
+2026-06-25,Google Ads,Search - Competitors,Enabled,159,9,18.46,0,0.0
+2026-06-26,Google Ads,Search - Brand,Enabled,431,77,39.41,6,336.83
+2026-06-26,Google Ads,Search - Generic,Enabled,1037,75,111.97,3,201.9
+2026-06-26,Google Ads,Performance Max,Enabled,1180,78,70.1,3,218.75
+2026-06-26,Google Ads,Search - Competitors,Enabled,117,8,17.82,0,0.0
+2026-06-27,Google Ads,Search - Brand,Enabled,313,67,34.55,5,346.43
+2026-06-27,Google Ads,Search - Generic,Enabled,967,58,89.33,2,127.58
+2026-06-27,Google Ads,Performance Max,Enabled,1120,70,59.77,2,126.35
+2026-06-27,Google Ads,Search - Competitors,Enabled,84,6,14.81,0,0.0
+2026-06-28,Google Ads,Search - Brand,Enabled,275,56,32.12,5,365.63
+2026-06-28,Google Ads,Search - Generic,Enabled,855,57,90.27,1,62.0
+2026-06-28,Google Ads,Performance Max,Enabled,1034,65,61.24,2,147.52
+2026-06-28,Google Ads,Search - Competitors,Enabled,84,6,13.85,0,0.0
+2026-06-29,Google Ads,Search - Brand,Enabled,360,69,39.62,6,380.81
+2026-06-29,Google Ads,Search - Generic,Enabled,1109,65,102.1,2,147.91
+2026-06-29,Google Ads,Performance Max,Enabled,1402,81,69.81,2,143.78
+2026-06-29,Google Ads,Search - Competitors,Enabled,97,7,16.56,0,0.0
+2026-06-30,Google Ads,Search - Brand,Enabled,366,67,38.96,5,358.13
+2026-06-30,Google Ads,Search - Generic,Enabled,1114,65,110.69,2,126.43
+2026-06-30,Google Ads,Performance Max,Enabled,1314,84,72.47,2,139.94
+2026-06-30,Google Ads,Search - Competitors,Enabled,130,8,17.82,0,0.0
+2026-07-01,Google Ads,Search - Brand,Enabled,337,74,39.94,6,363.81
+2026-07-01,Google Ads,Search - Generic,Enabled,847,63,102.52,2,142.05
+2026-07-01,Google Ads,Performance Max,Enabled,1105,75,64.94,2,132.18
+2026-07-01,Google Ads,Search - Competitors,Enabled,97,7,16.57,0,0.0
+2026-07-02,Google Ads,Search - Brand,Enabled,354,66,38.98,7,416.09
+2026-07-02,Google Ads,Search - Generic,Enabled,1188,66,103.97,2,130.08
+2026-07-02,Google Ads,Performance Max,Enabled,1088,68,66.3,1,73.62
+2026-07-02,Google Ads,Search - Competitors,Enabled,112,8,19.22,0,0.0
+2026-07-03,Google Ads,Search - Brand,Enabled,336,68,38.97,6,330.63
+2026-07-03,Google Ads,Search - Generic,Enabled,864,62,96.16,2,139.09
+2026-07-03,Google Ads,Performance Max,Enabled,1365,83,70.39,2,111.91
+2026-07-03,Google Ads,Search - Competitors,Enabled,124,8,17.71,0,0.0
+2026-07-04,Google Ads,Search - Brand,Enabled,424,74,37.86,5,317.92
+2026-07-04,Google Ads,Search - Generic,Enabled,931,59,91.3,2,113.42
+2026-07-04,Google Ads,Performance Max,Enabled,1175,77,65.15,2,149.53
+2026-07-04,Google Ads,Search - Competitors,Enabled,108,7,15.47,0,0.0
+2026-07-05,Google Ads,Search - Brand,Enabled,359,65,33.24,6,405.39
+2026-07-05,Google Ads,Search - Generic,Enabled,859,53,88.56,1,65.92
+2026-07-05,Google Ads,Performance Max,Enabled,977,69,59.51,2,137.82
+2026-07-05,Google Ads,Search - Competitors,Enabled,106,6,14.78,0,0.0
+2026-07-06,Google Ads,Search - Brand,Enabled,467,76,39.04,8,522.46
+2026-07-06,Google Ads,Search - Generic,Enabled,1182,71,115.27,3,176.47
+2026-07-06,Google Ads,Performance Max,Enabled,995,72,68.0,2,114.98
+2026-07-06,Google Ads,Search - Competitors,Enabled,100,7,17.52,0,0.0
+2026-07-07,Google Ads,Search - Brand,Enabled,329,71,39.4,6,426.14
+2026-07-07,Google Ads,Search - Generic,Enabled,1088,73,109.77,3,197.73
+2026-07-07,Google Ads,Performance Max,Enabled,1172,80,67.5,2,134.1
+2026-07-07,Google Ads,Search - Competitors,Enabled,128,8,17.73,0,0.0
+2026-07-08,Google Ads,Search - Brand,Enabled,297,65,39.13,7,395.51
+2026-07-08,Google Ads,Search - Generic,Enabled,957,68,107.89,2,148.11
+2026-07-08,Google Ads,Performance Max,Enabled,991,70,65.0,2,112.69
+2026-07-08,Google Ads,Search - Competitors,Enabled,143,9,19.0,0,0.0
+2026-07-09,Google Ads,Search - Brand,Enabled,320,66,39.25,6,393.54
+2026-07-09,Google Ads,Search - Generic,Enabled,1033,62,102.86,2,139.43
+2026-07-09,Google Ads,Performance Max,Enabled,1192,79,69.99,2,120.41
+2026-07-09,Google Ads,Search - Competitors,Enabled,115,7,17.81,0,0.0
+2026-07-10,Google Ads,Search - Brand,Enabled,313,67,39.34,6,340.53
+2026-07-10,Google Ads,Search - Generic,Enabled,1042,64,108.82,2,112.6
+2026-07-10,Google Ads,Performance Max,Enabled,1013,73,70.59,2,147.09
+2026-07-10,Google Ads,Search - Competitors,Enabled,122,8,18.5,0,0.0
+2026-07-11,Google Ads,Search - Brand,Enabled,305,59,34.46,5,355.37
+2026-07-11,Google Ads,Search - Generic,Enabled,969,55,90.17,2,149.98
+2026-07-11,Google Ads,Performance Max,Enabled,966,68,62.1,2,112.95
+2026-07-11,Google Ads,Search - Competitors,Enabled,109,7,16.75,0,0.0
+2026-07-12,Google Ads,Search - Brand,Enabled,380,65,37.6,7,445.57
+2026-07-12,Google Ads,Search - Generic,Enabled,1061,61,90.9,2,116.59
+2026-07-12,Google Ads,Performance Max,Enabled,936,58,54.01,2,145.8
+2026-07-12,Google Ads,Search - Competitors,Enabled,103,7,15.4,0,0.0
+2026-07-13,Google Ads,Search - Brand,Enabled,417,71,39.4,7,406.59
+2026-07-13,Google Ads,Search - Generic,Enabled,968,65,108.33,2,132.54
+2026-07-13,Google Ads,Performance Max,Enabled,1591,89,74.55,3,199.61
+2026-07-13,Google Ads,Search - Competitors,Enabled,126,8,18.54,0,0.0
+2026-07-14,Google Ads,Search - Brand,Enabled,396,75,39.95,7,480.9
+2026-07-14,Google Ads,Search - Generic,Enabled,1192,67,100.75,2,129.37
+2026-07-14,Google Ads,Performance Max,Enabled,1159,71,65.86,2,139.37
+2026-07-14,Google Ads,Search - Competitors,Enabled,138,8,19.3,0,0.0
+2026-07-15,Google Ads,Search - Brand,Enabled,406,71,39.12,5,304.02
+2026-07-15,Google Ads,Search - Generic,Enabled,1033,62,102.57,2,116.39
+2026-07-15,Google Ads,Performance Max,Enabled,1208,74,67.58,2,129.93
+2026-07-15,Google Ads,Search - Competitors,Enabled,130,8,18.05,0,0.0
+2026-07-16,Google Ads,Search - Brand,Enabled,364,66,39.06,4,259.59
+2026-07-16,Google Ads,Search - Generic,Enabled,1055,68,113.03,2,143.89
+2026-07-16,Google Ads,Performance Max,Enabled,1035,72,69.03,2,124.64
+2026-07-16,Google Ads,Search - Competitors,Enabled,135,8,17.64,0,0.0
+2026-07-17,Google Ads,Search - Brand,Enabled,310,68,39.14,6,344.26
+2026-07-17,Google Ads,Search - Generic,Enabled,1029,73,114.98,2,147.56
+2026-07-17,Google Ads,Performance Max,Enabled,1304,85,73.57,2,111.81
+2026-07-17,Google Ads,Search - Competitors,Enabled,124,8,16.69,0,0.0
+2026-07-18,Google Ads,Search - Brand,Enabled,406,69,37.26,7,488.5
+2026-07-18,Google Ads,Search - Generic,Enabled,754,54,85.67,2,138.35
+2026-07-18,Google Ads,Performance Max,Enabled,962,60,57.12,2,149.2
+2026-07-18,Google Ads,Search - Competitors,Enabled,100,7,15.56,0,0.0
+2026-07-19,Google Ads,Search - Brand,Enabled,280,58,34.78,5,347.14
+2026-07-19,Google Ads,Search - Generic,Enabled,828,56,85.4,2,143.65
+2026-07-19,Google Ads,Performance Max,Enabled,1006,56,52.06,2,114.4
+2026-07-19,Google Ads,Search - Competitors,Enabled,103,6,13.01,0,0.0
+2026-07-20,Google Ads,Search - Brand,Enabled,328,67,39.85,4,231.05
+2026-07-20,Google Ads,Search - Generic,Enabled,630,43,98.85,1,61.28
+2026-07-20,Google Ads,Performance Max,Enabled,1099,68,65.42,2,140.88
+2026-07-20,Google Ads,Search - Competitors,Enabled,116,8,18.8,0,0.0
+2026-07-21,Google Ads,Search - Brand,Enabled,320,70,39.07,5,303.9
+2026-07-21,Google Ads,Search - Generic,Enabled,668,41,98.85,1,73.67
+2026-07-21,Google Ads,Performance Max,Enabled,1479,85,74.14,3,187.78
+2026-07-21,Google Ads,Search - Competitors,Enabled,107,8,19.73,0,0.0
+2026-07-22,Google Ads,Search - Brand,Enabled,364,68,39.22,5,322.91
+2026-07-22,Google Ads,Search - Generic,Enabled,570,42,98.74,1,57.75
+2026-07-22,Google Ads,Performance Max,Enabled,1303,78,71.62,2,131.24
+2026-07-22,Google Ads,Search - Competitors,Enabled,142,9,18.5,0,0.0
+2026-07-23,Google Ads,Search - Brand,Enabled,356,77,39.46,6,442.2
+2026-07-23,Google Ads,Search - Generic,Enabled,813,48,112.95,2,122.85
+2026-07-23,Google Ads,Performance Max,Enabled,1320,75,72.04,2,131.41
+2026-07-23,Google Ads,Search - Competitors,Enabled,109,8,18.8,0,0.0
+2026-07-24,Google Ads,Search - Brand,Enabled,369,68,40.0,6,442.39
+2026-07-24,Google Ads,Search - Generic,Enabled,634,46,114.7,1,66.36
+2026-07-24,Google Ads,Performance Max,Enabled,1087,66,64.5,2,131.73
+2026-07-24,Google Ads,Search - Competitors,Enabled,97,7,17.98,0,0.0
+2026-07-25,Google Ads,Search - Brand,Enabled,370,65,34.27,5,348.66
+2026-07-25,Google Ads,Search - Generic,Enabled,570,40,94.44,1,72.12
+2026-07-25,Google Ads,Performance Max,Enabled,1025,67,64.22,1,68.39
+2026-07-25,Google Ads,Search - Competitors,Enabled,113,7,14.34,0,0.0
+2026-07-26,Google Ads,Search - Brand,Enabled,320,57,33.11,5,276.14
+2026-07-26,Google Ads,Search - Generic,Enabled,640,36,86.58,1,61.14
+2026-07-26,Google Ads,Performance Max,Enabled,836,61,54.94,2,122.44
+2026-07-26,Google Ads,Search - Competitors,Enabled,82,5,13.3,0,0.0

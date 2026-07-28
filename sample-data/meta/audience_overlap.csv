@@ -1,0 +1,6 @@
+audience_a,audience_b,overlap_pct,note
+Broad UK 25-54,LAL 1% Purchasers,18,no mutual exclusions
+Broad UK 25-54,LAL 5% Purchasers,24,no mutual exclusions
+LAL 1% Purchasers,LAL 5% Purchasers,61,"1% nested inside 5%, no exclusion"
+Broad UK 25-54,Visitors 30d + ATC,6,prospecting does not exclude purchasers
+LAL 5% Purchasers,Visitors 30d + ATC,9,no purchaser exclusion

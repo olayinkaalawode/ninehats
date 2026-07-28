@@ -1,0 +1,20 @@
+# findings generated when running the agents in this directory
+# (anchored to repo root — examples/ ships committed output on purpose)
+/audit-*.md
+/daily-briefing-*.md
+/fatigue-check-*.md
+/search-terms-review-*.md
+/negatives-*.csv
+/budget-review-*.md
+/competitor-intel-*.md
+/audience-overlap-2*.md
+/lp-review-*.md
+/creative-brief-*.md
+/report-*.md
+/weekly-wrap-2*.md
+
+# local junk
+.DS_Store
+__pycache__/
+*.pyc
+logs/
