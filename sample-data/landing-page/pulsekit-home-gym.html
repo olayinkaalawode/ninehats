@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PulseKit | Welcome</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXX');</script>
+<style>
+body{font-family:Georgia,serif;margin:0;color:#222}
+nav{display:flex;gap:24px;padding:18px 40px;border-bottom:1px solid #eee}
+nav a{color:#444;text-decoration:none;font-size:14px}
+.hero{padding:60px 40px;text-align:center}
+.hero img{width:100%;max-width:1600px}
+h1{font-size:34px;font-weight:normal}
+.btn{background:#7a7a7a;color:#fff;padding:10px 22px;border:none;font-size:14px}
+.features{display:flex;gap:30px;padding:40px}
+.features div{flex:1;font-size:14px;line-height:1.7}
+form{max-width:520px;margin:40px auto;display:flex;flex-direction:column;gap:10px}
+input,select{padding:10px;font-size:14px}
+footer{padding:30px 40px;font-size:12px;color:#999}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="/">Home</a><a href="/about">About Us</a><a href="/blog">Blog</a>
+  <a href="/products">Products</a><a href="/careers">Careers</a>
+  <a href="/wholesale">Wholesale</a><a href="/contact">Contact</a>
+</nav>
+
+<section class="hero">
+  <h1>Welcome to PulseKit — Redefining Fitness Excellence Through Innovation</h1>
+  <p>We believe in empowering your wellness journey with premium solutions.</p>
+  <img src="https://cdn.example.com/img/hero-lifestyle-4800x2700.jpg" alt="">
+  <br><br>
+  <button class="btn" onclick="location.href='/products'">Learn More</button>
+</section>
+
+<section class="features">
+  <div><h3>Our Philosophy</h3>Founded in 2021, PulseKit has been on a mission to reimagine what fitness means for the modern consumer. Our team of passionate innovators works tirelessly to deliver excellence.</div>
+  <div><h3>Innovation</h3>We leverage cutting-edge materials science and ergonomic research to craft solutions that seamlessly integrate into your lifestyle.</div>
+  <div><h3>Community</h3>Join thousands of members on a journey towards holistic wellness and self-improvement, one rep at a time.</div>
+</section>
+
+<section>
+  <h2 style="text-align:center">Get In Touch</h2>
+  <form action="/submit" method="post">
+    <input type="text" name="first" placeholder="First name" required>
+    <input type="text" name="last" placeholder="Last name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="tel" name="phone" placeholder="Phone number" required>
+    <input type="text" name="company" placeholder="Company (optional)">
+    <select name="hear"><option>How did you hear about us?</option><option>Search</option><option>Social</option><option>Friend</option></select>
+    <input type="text" name="goals" placeholder="Tell us about your fitness goals" required>
+    <button class="btn" type="submit">Submit</button>
+  </form>
+</section>
+
+<footer>© 2026 PulseKit Ltd. All rights reserved. | Privacy | Terms</footer>
+
+<script>
+// Newsletter popup after 3 seconds
+setTimeout(function(){
+  var d=document.createElement('div');
+  d.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center';
+  d.innerHTML='<div style="background:#fff;padding:40px;max-width:400px"><h3>Join our newsletter!</h3><input placeholder="Email"><button class="btn">Sign up</button></div>';
+  document.body.appendChild(d);
+},3000);
+</script>
+</body>
+</html>

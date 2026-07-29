@@ -35,15 +35,16 @@ git clone https://github.com/YOUR_USERNAME/paid-media-agents.git
 claude --plugin-dir ./paid-media-agents
 ```
 
-Then try it on the bundled demo account (PulseKit, a fictional UK fitness ecommerce brand — 90 days of realistic Google + Meta data with seven planted problems):
+Then try it on the bundled demo account (PulseKit, a fictional UK fitness ecommerce brand — 90 days of realistic Google + Meta data with eight planted problems):
 
 ```text
 > /paid-media-agents:daily-audit
 > Use the search-terms-reviewer agent on sample-data/google/search_terms.csv. We sell home fitness kits.
 > Use the audience-overlap-checker agent on the sample data.
+> Use the landing-page-reviewer agent on sample-data/landing-page/pulsekit-home-gym.html.
 ```
 
-The agents will find, among other things: a +76% CPA spike on generic search driven by CPC inflation, a Meta delivery cliff from a budget cut, a fatiguing UGC video at 3.25 frequency, ~£1,350 of spend on job-seeker/DIY/freebie queries, a nested-lookalike overlap at 61%, and a budget-limited brand campaign converting at £6.57 against a £25 target. See [examples/](examples/) for real output.
+The agents will find, among other things: a +76% CPA spike on generic search driven by CPC inflation, a Meta delivery cliff from a budget cut, a fatiguing UGC video crossing 3× frequency with three weeks of CTR decline, ~£520/month of spend on job-seeker/DIY/freebie queries (with new junk themes emerging in the last 3 days), a nested-lookalike overlap at 61%, a budget-limited brand campaign converting at £6.57 against a £25 target, and a landing page whose headline matches none of the keywords paying to reach it. All nine agents have been test-run against this dataset and caught every planted problem — see [examples/](examples/) for real output.
 
 ## How it works
 
@@ -78,6 +79,7 @@ paid-media-agents/
 ├── sample-data/                   # 90-day demo dataset (regenerate: scripts/generate_sample_data.py)
 │   ├── google/  campaign_daily.csv · search_terms.csv
 │   ├── meta/    campaign_daily.csv · ad_creative_daily.csv · audience_overlap.csv
+│   ├── landing-page/  pulsekit-home-gym.html (deliberately broken, for the CRO reviewer)
 │   └── budgets.csv
 ├── examples/                      # real agent output on the sample data
 ├── scripts/generate_sample_data.py

@@ -18,20 +18,24 @@ If neither exists, say exactly what export you need (Google Ads: Campaigns repor
 
 ## Audit procedure
 
-Run every check across four lookback windows: **30, 15, 7, and 3 days**. The 30-day window is the baseline; the shorter windows reveal trend direction and recency of any problem.
+Run every check across four lookback windows: **30, 15, 7, and 3 days**. The 30-day window is the baseline; 7 and 3 days reveal recency; the 15-day window is the tiebreaker — a metric moving in the same direction at 15, 7 AND 3 days is a trend, while a 3-day move that the 15-day window doesn't support is more likely noise. Windows are measured back from the last full day of data; if data lags the run date, say so.
+
+Ask for (or read from project context) the account's **target CPA/ROAS**. The relative checks below catch changes; the target catches campaigns that were never good — both matter.
 
 For each active campaign compute per window: spend, impressions, clicks, CTR, CPC, conversions, CPA, ROAS (if conversion value exists), and share of account spend.
 
 ### Checks and thresholds
 
-1. **CPA spike** — flag when 3-day or 7-day CPA is >25% above the 30-day CPA (only where the window has ≥3 conversions or ≥1.5× the 30-day cost-per-conversion in spend; otherwise mark "low signal", not "spike").
+1. **CPA spike** — flag when 3-day or 7-day CPA is >25% above the 30-day CPA. Signal requirement: the window has ≥3 conversions, OR zero conversions on window spend ≥1.5× the 30-day CPA (which is itself a spike); anything below that is "low signal", not "spike". If check 8 (recent edits) also applies to the same window, attribute the volatility to relearning, cap the severity at 🟡, and set a re-check date instead of recommending action.
 2. **Delivery change** — flag when 3-day average daily impressions or spend moved >30% vs the 30-day daily average. Classify as drop or surge and check whether it coincides with a budget or status change.
 3. **CTR decay** — flag when 7-day CTR is >20% below 30-day CTR.
 4. **ROAS erosion** — flag when 7-day ROAS is >20% below the 30-day ROAS on campaigns with revenue tracking.
 5. **Zero-delivery** — any active campaign with spend > 0 in the 30-day window but zero impressions in the last 3 days. This is urgent: usually disapproval, billing, or audience exhaustion.
 6. **Spend concentration** — note when one campaign takes >50% of account spend; a single point of failure deserves a comment even when performing.
 7. **Conversion tracking sanity** — a campaign whose conversions dropped to zero while clicks held steady in the last 3 days is more likely a tracking break than a performance problem. Say so explicitly.
-8. **Learning phase / recent edits** (Meta) — if the data shows a campaign restarted or budget moved >20% within the last 3 days, attribute short-window volatility to relearning before calling it a performance issue.
+8. **Learning phase / recent edits** (Meta) — if the data shows a campaign restarted or budget moved >20% within the last 3 days, attribute short-window volatility to relearning before calling it a performance issue. Daily exports rarely carry a budget column: infer edits from step changes in daily spend (a >30% single-day level shift that persists), and say the inference is from spend patterns, not change history.
+9. **Above-target** — flag any campaign whose 30-day CPA is >25% above target CPA (or ROAS >25% below target) even when no window-relative check fires. A campaign can be stable and still be a bad campaign.
+10. **Zero-conversion spend** — flag any campaign with 30-day spend >3× target CPA and zero conversions in the full 30 days. CPA math can't catch this (division by zero); it is usually the largest pure waste in an account. Before flagging, rule out a tracking break (check 7) and note if the campaign is a deliberate strategic bet (e.g. competitor conquesting) — then the flag becomes "decision needed", not "error".
 
 ### Severity
 
@@ -41,7 +45,7 @@ For each active campaign compute per window: spend, impressions, clicks, CTR, CP
 
 ## Output format
 
-Produce a markdown report saved as `audit-YYYY-MM-DD.md`:
+Produce a markdown report saved as `audit-YYYY-MM-DD.md` (run date) in the project working directory, unless the caller specifies a different path:
 
 1. **Verdict line** — one sentence: overall account state and the single most important action today.
 2. **Scorecard table** — every active campaign: platform, 30d/7d/3d CPA, 30d/3d daily spend, status emoji.
