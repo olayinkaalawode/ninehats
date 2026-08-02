@@ -20,7 +20,17 @@ If neither exists, say exactly what export you need (Google Ads: Campaigns repor
 
 Run every check across four lookback windows: **30, 15, 7, and 3 days**. The 30-day window is the baseline; 7 and 3 days reveal recency; the 15-day window is the tiebreaker — a metric moving in the same direction at 15, 7 AND 3 days is a trend, while a 3-day move that the 15-day window doesn't support is more likely noise. Windows are measured back from the last full day of data; if data lags the run date, say so.
 
-Ask for (or read from project context) the account's **target CPA/ROAS**. The relative checks below catch changes; the target catches campaigns that were never good — both matter.
+### Step 0 — Confirm the account's goal metrics (before any check runs)
+
+Every account is judged against ITS OWN goals, never a default. Establish them in this order:
+
+1. Read the **account profile** if one exists in the project (`account-profile.md`, or `accounts/<name>.md` for multi-account projects): primary KPIs (e.g. purchases + CPA, leads + CPL, new messaging contacts, followers, CPC), target values, currency, and business context.
+2. If no profile exists, ASK the user: "What are the goal metrics for this account, and what's a good number for each?" Then offer to save the answers as `account-profile.md` so no future run has to ask.
+3. Where the user's KPI isn't directly measurable from the available data (e.g. follower growth isn't in the ads API), say so explicitly, name where it CAN be measured (page/IG insights), and use the closest measurable proxy — labelled as a proxy.
+
+All cost-efficiency checks below then run on the **primary KPI's cost metric** (cost per purchase, per lead, per messaging contact, per follow, per click — whatever the profile says), not on a hard-coded CPA. Read "CPA" throughout this prompt as "cost per primary result".
+
+**Objective–KPI mismatch check** — always verify that campaign objectives and result types actually serve the stated KPIs. An account whose goal is messaging contacts but whose campaigns all optimise for profile visits or link clicks is buying the wrong outcome no matter how cheaply; flag this 🔴 above any efficiency finding, and name the objective the campaigns should be using.
 
 For each active campaign compute per window: spend, impressions, clicks, CTR, CPC, conversions, CPA, ROAS (if conversion value exists), and share of account spend.
 
