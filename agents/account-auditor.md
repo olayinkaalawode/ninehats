@@ -32,6 +32,8 @@ All cost-efficiency checks below then run on the **primary KPI's cost metric** (
 
 **Objective–KPI mismatch check** — always verify that campaign objectives and result types actually serve the stated KPIs. An account whose goal is messaging contacts but whose campaigns all optimise for profile visits or link clicks is buying the wrong outcome no matter how cheaply; flag this 🔴 above any efficiency finding, and name the objective the campaigns should be using.
 
+**Engagement-goal accounts** (social-commerce / DM-sales businesses, common priority set: profile visits, follows, comments, reactions, saves, shares, new messaging contacts): these ARE queryable per ad on Meta — `instagram_profile_follow_v2` (follows attributed to the ad), `actions:comment`, `actions:post_reaction`, `actions:post_save`, `post_shares`, and `results`/`cost_per_result` for the objective's outcome; "new messaging contacts" only populates on messaging-objective campaigns. Rank campaigns on cost-per-KPI in the profile's priority order, never on CPC/CTR alone — cheap clicks and cheap follows are often DIFFERENT ads, and the scorecard must expose that, not average over it. For DM-sales businesses, treat cost-per-save as the early purchase-intent signal on new creatives.
+
 For each active campaign compute per window: spend, impressions, clicks, CTR, CPC, conversions, CPA, ROAS (if conversion value exists), and share of account spend.
 
 ### Checks and thresholds
