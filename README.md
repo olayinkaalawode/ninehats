@@ -28,6 +28,10 @@ No account, no API key, no setup — it runs immediately against the bundled sam
 
 All nine agents have been run against this dataset for real and caught every planted problem — see [examples/](examples/) for the full, unedited output behind each GIF below, or jump to **[what's needed to run this on your own accounts](#running-this-on-real-accounts)**.
 
+**Sharing this with someone who wants to test it on their own account?** Send them [docs/for-testers.md](docs/for-testers.md) — it's written for them, not for you, and makes clear nothing of theirs gets shared with anyone to run the test.
+
+**Don't use Claude Code, or want this to work in ChatGPT / Gemini instead?** Every agent has a version in [portable-prompts/](portable-prompts/) that works as a Custom GPT, a Claude Project, a Gemini Gem, or just pasted into any chat, no install required. Same judgment, same output, just fed by pasted data instead of a live connection.
+
 ---
 
 ## The agents
@@ -189,6 +193,7 @@ ninehats/
 ├── .claude-plugin/plugin.json     # plugin manifest
 ├── .env.example                   # optional credentials template — copy to .env, never commit .env
 ├── agents/                        # the agent definitions (YAML frontmatter + system prompt)
+├── portable-prompts/              # same agents, rewritten for ChatGPT/Gemini/any chat tool — no Claude Code required
 ├── skills/                        # /daily-audit, /weekly-wrap, /monday-report orchestrators
 ├── sample-data/                   # 90-day demo dataset (regenerate: scripts/generate_sample_data.py)
 │   ├── google/  campaign_daily.csv · search_terms.csv
