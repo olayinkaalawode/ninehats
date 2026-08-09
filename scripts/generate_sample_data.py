@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate realistic 90-day sample data for the paid-media-agents demo.
+"""Generate realistic 90-day sample data for the ninehats demo.
 
 Fictional brand: PulseKit — a UK DTC ecommerce brand selling home fitness kits.
 Target CPA ~ GBP 25. Currency: GBP.

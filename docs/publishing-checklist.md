@@ -15,7 +15,7 @@ Find your relay address at github.com/settings/emails ("Keep my email address pr
 ## 2. Create the repo on GitHub
 
 - github.com/new
-- Name it (e.g. `paid-media-agents`)
+- Name it (e.g. `ninehats`)
 - Public
 - **Do not** check "Add a README," "Add .gitignore," or "Choose a license" — you already have all three locally, and initializing them on GitHub will create a conflicting history you'd have to merge.
 - Create repository
@@ -23,8 +23,8 @@ Find your relay address at github.com/settings/emails ("Keep my email address pr
 ## 3. Push what you have
 
 ```bash
-cd paid-media-agents
-git remote add origin https://github.com/YOUR_USERNAME/paid-media-agents.git
+cd ninehats
+git remote add origin https://github.com/YOUR_USERNAME/ninehats.git
 git branch -M main
 git push -u origin main
 ```

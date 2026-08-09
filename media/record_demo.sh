@@ -22,7 +22,7 @@ cat > "$INNER" << EOF
 export TERM=xterm-256color
 export PATH="\$PATH:/root/.cargo/bin:/root/go/bin"
 clear
-printf '\033[1;36m~/paid-media-agents\033[0m \$ '
+printf '\033[1;36m~/ninehats\033[0m \$ '
 CMD='$CMD'
 for ((i=0; i<\${#CMD}; i++)); do
   printf '%s' "\${CMD:\$i:1}"

@@ -4,9 +4,9 @@ The agents map to a real paid media operating rhythm:
 
 | When | What | Command |
 |---|---|---|
-| Every weekday 8:00 | Daily audit (+ fatigue Tue/Fri) | `/paid-media-agents:daily-audit` |
-| Friday 15:00 | Budget pacing + search term hygiene | `/paid-media-agents:weekly-wrap` |
-| Monday 8:30 | Weekly client report | `/paid-media-agents:monday-report` |
+| Every weekday 8:00 | Daily audit (+ fatigue Tue/Fri) | `/ninehats:daily-audit` |
+| Friday 15:00 | Budget pacing + search term hygiene | `/ninehats:weekly-wrap` |
+| Monday 8:30 | Weekly client report | `/ninehats:monday-report` |
 | 1st of month | Competitor intel + audience overlap | explicit agent invocations |
 
 ## Option 1 — cron + Claude Code headless
@@ -19,16 +19,16 @@ crontab -e
 
 ```cron
 # Daily audit, weekdays 08:00
-0 8 * * 1-5  cd ~/accounts/client-a && claude -p "/paid-media-agents:daily-audit" --plugin-dir ~/paid-media-agents >> logs/audit.log 2>&1
+0 8 * * 1-5  cd ~/accounts/client-a && claude -p "/ninehats:daily-audit" --plugin-dir ~/ninehats >> logs/audit.log 2>&1
 
 # Weekly wrap, Friday 15:00
-0 15 * * 5   cd ~/accounts/client-a && claude -p "/paid-media-agents:weekly-wrap" --plugin-dir ~/paid-media-agents >> logs/wrap.log 2>&1
+0 15 * * 5   cd ~/accounts/client-a && claude -p "/ninehats:weekly-wrap" --plugin-dir ~/ninehats >> logs/wrap.log 2>&1
 
 # Monday report, 08:30
-30 8 * * 1   cd ~/accounts/client-a && claude -p "/paid-media-agents:monday-report client" --plugin-dir ~/paid-media-agents >> logs/report.log 2>&1
+30 8 * * 1   cd ~/accounts/client-a && claude -p "/ninehats:monday-report client" --plugin-dir ~/ninehats >> logs/report.log 2>&1
 
 # Monthly: competitor + overlap, 1st at 09:00
-0 9 1 * *    cd ~/accounts/client-a && claude -p "Use the competitor-spy agent, then the audience-overlap-checker agent." --plugin-dir ~/paid-media-agents >> logs/monthly.log 2>&1
+0 9 1 * *    cd ~/accounts/client-a && claude -p "Use the competitor-spy agent, then the audience-overlap-checker agent." --plugin-dir ~/ninehats >> logs/monthly.log 2>&1
 ```
 
 Notes: run one account per project directory so findings files stay per-client; add `--allowedTools` / permission settings appropriate to unattended runs; fresh exports must land in the project before the run (a small download script or MCP connector solves this).
@@ -50,7 +50,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: npm install -g @anthropic-ai/claude-code
-      - run: claude -p "/paid-media-agents:daily-audit" --plugin-dir ./paid-media-agents
+      - run: claude -p "/ninehats:daily-audit" --plugin-dir ./ninehats
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - run: |

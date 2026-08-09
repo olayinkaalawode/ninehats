@@ -57,7 +57,7 @@ A scheduled script pulls fresh data into the project before each agent run — r
 ```text
 cron 07:45 → fetch_exports.py (Google Ads API / Meta API, read-only service creds)
              writes data/google/*.csv, data/meta/*.csv
-cron 08:00 → claude -p "/paid-media-agents:daily-audit"
+cron 08:00 → claude -p "/ninehats:daily-audit"
 ```
 
 This keeps a hard boundary: credentials live in a 50-line fetch script you fully control; the AI only ever sees CSVs.

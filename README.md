@@ -1,4 +1,6 @@
-# Paid Media Agents
+# NineHats
+
+*A Full Stack PPC project*
 
 **Nine specialist AI agents that run the daily, weekly and monthly workflows of a Paid Social / Paid Search / PPC manager** — built as a [Claude Code](https://code.claude.com/docs) plugin.
 
@@ -11,14 +13,14 @@ Each agent encodes real media-buying judgment: the lookback windows, thresholds,
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/paid-media-agents.git
-claude --plugin-dir ./paid-media-agents
+git clone https://github.com/YOUR_USERNAME/ninehats.git
+claude --plugin-dir ./ninehats
 ```
 
 No account, no API key, no setup — it runs immediately against the bundled sample data (PulseKit, a fictional UK home-fitness-kit ecommerce brand, 90 days of realistic Google + Meta data with eight planted problems):
 
 ```text
-> /paid-media-agents:daily-audit
+> /ninehats:daily-audit
 > Use the search-terms-reviewer agent on sample-data/google/search_terms.csv. We sell home fitness kits.
 > Use the audience-overlap-checker agent on the sample data.
 > Use the landing-page-reviewer agent on sample-data/landing-page/pulsekit-home-gym.html.
@@ -140,9 +142,9 @@ Real output → [`examples/report-2026-07-27.md`](examples/report-2026-07-27.md)
 
 Three orchestrating skills chain them into routines:
 
-- **`/paid-media-agents:daily-audit`** — morning briefing: account audit (+ fatigue scan on Tue/Fri), merged and ranked by severity, ending with "today's top action".
-- **`/paid-media-agents:weekly-wrap`** — Friday close: budget pacing + search-term hygiene + set-up-for-next-week list.
-- **`/paid-media-agents:monday-report`** — the weekly client report, using last week's agent findings as the narrative "why".
+- **`/ninehats:daily-audit`** — morning briefing: account audit (+ fatigue scan on Tue/Fri), merged and ranked by severity, ending with "today's top action".
+- **`/ninehats:weekly-wrap`** — Friday close: budget pacing + search-term hygiene + set-up-for-next-week list.
+- **`/ninehats:monday-report`** — the weekly client report, using last week's agent findings as the narrative "why".
 
 ## How it works
 
@@ -183,7 +185,7 @@ Full walkthrough, including why competitor-spy's real run below hit bot-blocking
 ## Repository structure
 
 ```text
-paid-media-agents/
+ninehats/
 ├── .claude-plugin/plugin.json     # plugin manifest
 ├── .env.example                   # optional credentials template — copy to .env, never commit .env
 ├── agents/                        # the agent definitions (YAML frontmatter + system prompt)
@@ -219,7 +221,7 @@ Run the routines automatically — Claude Code headless mode with cron, GitHub A
 
 ```bash
 # 8am weekday audit (cron)
-0 8 * * 1-5  cd ~/accounts/client-a && claude -p "/paid-media-agents:daily-audit" --plugin-dir ~/paid-media-agents
+0 8 * * 1-5  cd ~/accounts/client-a && claude -p "/ninehats:daily-audit" --plugin-dir ~/ninehats
 ```
 
 ## Roadmap
