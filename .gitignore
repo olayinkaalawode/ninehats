@@ -19,3 +19,18 @@ __pycache__/
 *.pyc
 logs/
 test-output/
+
+# credentials — never commit these (see docs/connecting-real-data.md)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+client-secret*.json
+token.json
+
+# real client data you drop in for your own use — sample-data/ is the only
+# data meant to be committed (it's synthetic)
+/data/
+/accounts/
