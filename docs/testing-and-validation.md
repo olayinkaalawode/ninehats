@@ -8,7 +8,7 @@ NineHats includes a reproducible synthetic dataset for a fictional UK ecommerce 
 
 The repository's current validation approach is primarily scenario-based and manual. The documented examples show agent behaviour on the included fixture data. They are not an independent benchmark, a guarantee of accuracy on live accounts or evidence of performance across every advertising account.
 
-There is no claim here of a comprehensive automated test suite. If you add automated tests, document the command and expected result in this guide.
+The repository includes a small standard-library automated test suite for the synthetic sample-data generator. It checks CSV schemas, the 90-day date window, non-negative metrics and the key planted scenarios. These checks validate the fixture generator, not the accuracy of the AI agents or performance on live advertising accounts.
 
 ## Requirements
 
@@ -35,7 +35,7 @@ claude --plugin-dir .
 
 The commands below are examples to enter in the Claude Code session after the plugin is loaded.
 
-## 2. Regenerate the synthetic data
+## 2. Run automated sample-data checks\n\nFrom the repository root, run:\n\n```bash\npython3 -m unittest discover -s tests -v\n```\n\nThe tests generate files in a temporary directory, so the checked-in sample CSVs are not overwritten. They check expected headers and files, date coverage, non-negative numeric fields, the Google generic CPA increase, the Meta broad delivery drop, creative fatigue signals, newly appearing irrelevant search terms, brand campaign budget pressure and the nested lookalike overlap fixture.\n\nThese are deterministic fixture checks. They do not run Claude agents, judge model-generated recommendations or establish performance on live accounts.\n\n## 3. Regenerate the synthetic data
 
 From a terminal at the repository root:
 
@@ -52,7 +52,7 @@ git diff -- sample-data/
 
 The generator currently uses a fixed end date in its source. Regenerating the fixtures reproduces the scenario; it does not roll the dataset forward to today's date. Treat the sample as test data, never as a live or current account report.
 
-## 3. Run the core scenarios
+## 4. Run the core scenarios
 
 Run each agent against the relevant sample input. The exact invocation wording is flexible; the important part is to identify the agent and the supplied fixture.
 
@@ -81,7 +81,7 @@ Use the landing-page-reviewer agent on sample-data/landing-page/pulsekit-home-gy
 
 For competitor research and creative generation, follow the agent's input requirements and inspect the source files it uses. Do not treat blocked or unavailable public sources as evidence.
 
-## 4. Check the orchestration skills
+## 5. Check the orchestration skills
 
 Run each workflow from the Claude Code session:
 
@@ -95,7 +95,7 @@ Check that the workflow calls the intended agents, reads relevant prior findings
 
 The workflows depend on the files available in the working project. Run them in a clean copy of the sample project if you want to avoid mixing test outputs with other account reports.
 
-## 5. Review outputs
+## 6. Review outputs
 
 For each run, review the output against these checks:
 
@@ -109,7 +109,7 @@ For each run, review the output against these checks:
 
 Compare outputs with the corresponding files in `examples/`. The examples are reference runs, not exact text snapshots; wording and conclusions can vary with model version and context. Validate the reasoning and underlying figures rather than requiring identical prose.
 
-## 6. Test changes with edge cases
+## 7. Test changes with edge cases
 
 When changing thresholds, parsing or output instructions, add or run cases for:
 
@@ -124,7 +124,7 @@ When changing thresholds, parsing or output instructions, add or run cases for:
 
 A good test checks both the intended detection and the risk of a false positive. For example, a broad negative keyword should not exclude a relevant converting search term.
 
-## 7. Before publishing a change
+## 8. Before publishing a change
 
 From the repository root:
 
