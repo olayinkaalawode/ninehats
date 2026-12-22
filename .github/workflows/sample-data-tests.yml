@@ -1,0 +1,31 @@
+name: Sample data tests
+
+on:
+  push:
+    paths:
+      - "scripts/generate_sample_data.py"
+      - "tests/**"
+      - ".github/workflows/sample-data-tests.yml"
+  pull_request:
+    paths:
+      - "scripts/generate_sample_data.py"
+      - "tests/**"
+      - ".github/workflows/sample-data-tests.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  sample-data-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Run sample-data tests
+        run: python -m unittest discover -s tests -v
