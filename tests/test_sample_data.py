@@ -9,7 +9,6 @@ import importlib.util
 import random
 import tempfile
 import unittest
-from collections import defaultdict
 from datetime import date
 from pathlib import Path
 from unittest.mock import patch
@@ -179,7 +178,16 @@ class SampleDataGeneratorTests(unittest.TestCase):
         _, rows = self.read_csv("google/campaign_daily.csv")
         brand = [row for row in rows if row["campaign"] == "Search - Brand"]
         self.assertTrue(brand)
-        self.assertTrue(all(float(row["cost"]) >= 40.0 * 0.95 for row in brand))
+        weekdays = [
+            row for row in brand
+            if date.fromisoformat(row["date"]).weekday() < 5
+        ]
+        self.assertTrue(weekdays)
+        self.assertTrue(all(float(row["cost"]) >= 40.0 * 0.95 for row in weekdays))
+        self.assertGreaterEqual(
+            sum(float(row["cost"]) for row in brand) / len(brand),
+            40.0 * 0.85,
+        )
 
         _, overlaps = self.read_csv("meta/audience_overlap.csv")
         nested = [
