@@ -1,8 +1,8 @@
 # NineHats
 
-*A Full Stack PPC project*
+*An open-source AI toolkit for paid media and performance marketing.*
 
-**Nine specialist AI agents that run the daily, weekly and monthly workflows of a Paid Social / Paid Search / PPC manager** — built as a [Claude Code](https://code.claude.com/docs) plugin.
+**Nine core specialist AI agents for the daily, weekly and monthly workflows of paid social and paid search teams**, built as a [Claude Code](https://code.claude.com/docs) plugin. A separate experimental Instagram page reviewer is also included.
 
 Each agent encodes real media-buying judgment: the lookback windows, thresholds, and decision rules an experienced buyer applies by hand every day — auditing accounts, catching creative fatigue, mining search terms, pacing budgets, and writing reports clients actually read. Every GIF below is the **real, unedited output** of that agent running against the bundled sample data — not a mockup.
 
@@ -13,11 +13,11 @@ Each agent encodes real media-buying judgment: the lookback windows, thresholds,
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ninehats.git
+git clone https://github.com/olayinkaalawode/ninehats.git
 claude --plugin-dir ./ninehats
 ```
 
-No account, no API key, no setup — it runs immediately against the bundled sample data (PulseKit, a fictional UK home-fitness-kit ecommerce brand, 90 days of realistic Google + Meta data with eight planted problems):
+No advertising-platform account, API key or external data connection is needed for the demo. You do need Claude Code installed and signed in. The plugin runs against bundled sample data: PulseKit, a fictional UK home-fitness-kit ecommerce brand, with 90 days of synthetic Google and Meta data and eight deliberately planted problems:
 
 ```text
 > /ninehats:daily-audit
@@ -30,7 +30,7 @@ All nine agents have been run against this dataset for real and caught every pla
 
 **Sharing this with someone who wants to test it on their own account?** Send them [docs/for-testers.md](docs/for-testers.md) — it's written for them, not for you, and makes clear nothing of theirs gets shared with anyone to run the test.
 
-**Don't use Claude Code, or want this to work in ChatGPT / Gemini instead?** Every agent has a version in [portable-prompts/](portable-prompts/) that works as a Custom GPT, a Claude Project, a Gemini Gem, or just pasted into any chat, no install required. Same judgment, same output, just fed by pasted data instead of a live connection.
+**Prefer ChatGPT, Gemini or another chat tool?** Every core agent also has a version in [portable-prompts/](portable-prompts/) for use as a Custom GPT, Claude Project, Gemini Gem or a standalone prompt. These versions require you to provide the relevant exports or data manually and do not include Claude Code's live-tool access or automated file handoffs.
 
 ---
 
@@ -170,6 +170,16 @@ Three orchestrating skills chain them into routines:
 ```
 
 The agents share context through their output files: the auditor's findings feed the reporter's narrative, the fatigue checker and competitor spy feed the creative generator, and the search terms reviewer feeds both negatives and customer language back into copy. Each agent reads whatever prior reports exist in the project before running. The five agents that didn't ship an example at launch (search-terms-reviewer, competitor-spy, audience-overlap-checker, budget-monitor, creative-generator) have since been run for real too, including the cross-agent handoffs — `budget-monitor`'s real output references `account-auditor`'s flag on the same campaign, and `creative-generator`'s references both `search-terms-reviewer` and `competitor-spy` by file, exactly as designed, not staged.
+
+## Project status and scope
+
+Nine core agents are demonstrated against the bundled, reproducible PulseKit sample dataset. The dataset is synthetic and includes eight deliberately planted issues; the documented examples show how the agents respond to those test cases. This is useful validation of the included scenarios, not a claim of independent validation across a broad range of live advertiser accounts.
+
+The repository also includes an experimental tenth agent, `instagram-page-reviewer`. It reviews organic Instagram performance and uses a different data-access path from the paid-media agents, so it is not part of the nine-agent sample-data showcase.
+
+NineHats is an early-stage open-source project. Independent third-party adoption and external contributions are not yet established. Feedback, bug reports and practical test cases from marketers and developers are welcome.
+
+---
 
 ## Running this on real accounts
 
