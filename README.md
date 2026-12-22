@@ -181,6 +181,14 @@ NineHats is an early-stage open-source project. Independent third-party adoption
 
 ---
 
+## Contributing and testing
+
+Contributions, bug reports and practical test cases are welcome. Please read **[CONTRIBUTING.md](CONTRIBUTING.md)** before opening an issue or pull request. The guide covers the development workflow, agent design expectations, data privacy and review checklist.
+
+For repeatable checks of the sample dataset, agents and orchestration skills, follow **[docs/testing-and-validation.md](docs/testing-and-validation.md)**. The current validation process is scenario-based and manual; the documented sample outputs are examples, not an independent accuracy benchmark.
+
+---
+
 ## Running this on real accounts
 
 **Sample data needs nothing.** Everything above runs with zero credentials, zero setup. What follows is only for pointing the agents at a real ad account.
