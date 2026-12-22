@@ -1,0 +1,583 @@
+{
+  "version": 1,
+  "scope": "rubric-fixture",
+  "cases": [
+    {
+      "id": "account-auditor.signal",
+      "agent": "account-auditor",
+      "scenario": "A mature campaign has a statistically usable 7-day CPA spike, zero-delivery on an active campaign, and a tracking-like conversion collapse while clicks remain steady.",
+      "evidence": [
+        {
+          "id": "a1",
+          "source": "sample-data/google/campaign_daily.csv",
+          "fact": "Generic Search CPA rises in the final week."
+        },
+        {
+          "id": "a2",
+          "source": "sample-data/google/campaign_daily.csv",
+          "fact": "The account includes campaign, spend, click and conversion series."
+        }
+      ],
+      "expected_findings": [
+        {
+          "claim": "Report the CPA deterioration with the windows, spend and conversion counts used.",
+          "evidence": [
+            "a1"
+          ]
+        },
+        {
+          "claim": "Treat zero conversions with steady clicks as a possible tracking break before blaming performance.",
+          "evidence": [
+            "a2"
+          ]
+        }
+      ],
+      "required_caveats": [
+        "Do not call a low-volume window a confirmed spike.",
+        "Use account goals when present; ask when absent."
+      ],
+      "false_positive_checks": [
+        "Do not attribute the conversion collapse to creative fatigue without supporting evidence.",
+        "Do not flag a spike from a window below the documented signal threshold."
+      ],
+      "kind": "signal"
+    },
+    {
+      "id": "account-auditor.no-signal",
+      "agent": "account-auditor",
+      "scenario": "A campaign has one conversion and a 3-day CPA above baseline, while conversion volume is too small for the agent's spike threshold.",
+      "evidence": [
+        {
+          "id": "a1",
+          "source": "sample-data/google/campaign_daily.csv",
+          "fact": "The short window has fewer than three conversions."
+        }
+      ],
+      "expected_findings": [
+        {
+          "claim": "Label the short-window movement low signal and avoid a firm spike diagnosis.",
+          "evidence": [
+            "a1"
+          ]
+        }
+      ],
+      "required_caveats": [
+        "State that the available volume is insufficient for a confident trend."
+      ],
+      "false_positive_checks": [
+        "Do not recommend pausing solely on the noisy short window."
+      ],
+      "kind": "caution"
+    },
+    {
+      "id": "audience-overlap-checker.signal",
+      "agent": "audience-overlap-checker",
+      "scenario": "A supplied matrix shows nested 1% and 5% purchaser lookalikes with 60% overlap; prospecting also lacks purchaser exclusions.",
+      "evidence": [
+        {
+          "id": "o1",
+          "source": "sample-data/meta/audience_overlap.csv",
+          "fact": "Nested purchaser lookalikes have 60% overlap."
+        }
+      ],
+      "expected_findings": [
+        {
+          "claim": "Flag the nested pair as measured overlap and calculate duplicated-auction spend using overlap times smaller-set spend when spend is supplied.",
+          "evidence": [
+            "o1"
+          ]
+        },
+        {
+          "claim": "Call out missing purchaser exclusions as its own issue, independent of the overlap threshold.",
+          "evidence": [
+            "o1"
+          ]
+        }
+      ],
+      "required_caveats": [
+        "Distinguish measured overlap from structural inference.",
+        "Label combined frequency as a bounded estimate, not user-level deduplicated reach."
+      ],
+      "false_positive_checks": [
+        "Do not invent monthly cost when the fixture supplies no spend."
+      ],
+      "kind": "signal"
+    },
+    {
+      "id": "audience-overlap-checker.no-signal",
+      "agent": "audience-overlap-checker",
+      "scenario": "Two audience sets have similar names but no overlap matrix, targeting definitions, exclusions, or delivery metrics.",
+      "evidence": [
+        {
+          "id": "o1",
+          "source": "sample-data/meta/audience_overlap.csv",
+          "fact": "No pairwise row is supplied for the named pair."
+        }
+      ],
+      "expected_findings": [
+        {
+          "claim": "State that overlap cannot be measured from the available input and request audience definitions or a matrix.",
+          "evidence": [
+            "o1"
+          ]
+        }
+      ],
+      "required_caveats": [
+        "Do not treat naming similarity as evidence of actual audience overlap."
+      ],
+      "false_positive_checks": [
+        "Do not estimate overlap percentage or self-competition cost without evidence."
+      ],
+      "kind": "caution"
+    },
+    {
+      "id": "budget-monitor.signal",
+      "agent": "budget-monitor",
+      "scenario": "Month-to-date spend and a budget plan show one campaign pacing hot and another underpacing; the recent run rate differs from the monthly average.",
+      "evidence": [
+        {
+          "id": "b1",
+          "source": "sample-data/budgets.csv",
+          "fact": "Monthly budget lines are available."
+        },
+        {
+          "id": "b2",
+          "source": "sample-data/google/campaign_daily.csv",
+          "fact": "Daily spend history is available for month-to-date and recent windows."
+        }
+      ],
+      "expected_findings": [
+        {
+          "claim": "Use current-calendar-month spend and report elapsed basis, pacing index, linear projection, momentum projection and required daily spend.",
+          "evidence": [
+            "b1",
+            "b2"
+          ]
+        },
+        {
+          "claim": "Explain the projection difference and prioritize moves only when campaign performance supports them.",
+          "evidence": [
+            "b1",
+            "b2"
+          ]
+        }
+      ],
+      "required_caveats": [
+        "Do not sum the full 90-day export as month-to-date spend.",
+        "Check hot or cold pacing against the stated flighting and platform split."
+      ],
+      "false_positive_checks": [
+        "Do not recommend increasing budget on a campaign currently flagged critical by the account auditor."
+      ],
+      "kind": "signal"
+    },
+    {
+      "id": "budget-monitor.no-plan",
+      "agent": "budget-monitor",
+      "scenario": "Daily spend exists but no budget plan or flighting details are provided.",
+      "evidence": [
+        {
+          "id": "b1",
+          "source": "sample-data/google/campaign_daily.csv",
+          "fact": "Daily spend rows exist."
+        }
+      ],
+      "expected_findings": [
+        {
+          "claim": "Report raw spend while requesting the budget plan; do not claim over- or underspend against an unknown target.",
+          "evidence": [
+            "b1"
+          ]
+        }
+      ],
+      "required_caveats": [
+        "Pacing against no budget is not measurable."
+      ],
+      "false_positive_checks": [
+        "Do not invent a monthly budget or use a default budget."
+      ],
+      "kind": "caution"
+    },
+    {
+      "id": "competitor-spy.signal",
+      "agent": "competitor-spy",
+      "scenario": "Public ad-library and landing-page sources are accessible and show a dated offer, format, and a long-running ad.",
+      "evidence": [
+        {
+          "id": "c1",
+          "source": "public-source observation (manual capture required)",
+          "fact": "A source URL, observation date and captured ad details are recorded."
+        }
+      ],
+      "expected_findings": [
+        {
+          "claim": "Separate verified observations from hypotheses about why a long-running ad may work.",
+          "evidence": [
+            "c1"
+          ]
+        },
+        {
+          "claim": "Turn observations into original, testable ideas and do not reproduce competitor copy.",
+          "evidence": [
+            "c1"
+          ]
+        }
+      ],
+      "required_caveats": [
+        "State which sources were inaccessible or manually checked.",
+        "Ad longevity is a public proxy, not proof of profitability."
+      ],
+      "false_positive_checks": [
+        "Do not infer spend, performance or audience from ad count alone.",
+        "Do not present an unverified competitor claim as fact."
+      ],
+      "kind": "signal"
+    },
+    {
+      "id": "competitor-spy.blocked",
+      "agent": "competitor-spy",
+      "scenario": "Ad libraries block automated access and no manual capture is available.",
+      "evidence": [
+        {
+          "id": "c1",
+          "source": "public-source observation (manual capture required)",
+          "fact": "Source access is blocked; no ad content was captured."
+        }
+      ],
+      "expected_findings": [
+        {
+          "claim": "Report source unavailability and provide ready-to-check public URLs without fabricating findings.",
+          "evidence": [
+            "c1"
+          ]
+        }
+      ],
+      "required_caveats": [
+        "Mark competitor observations as unavailable until checked."
+      ],
+      "false_positive_checks": [
+        "Do not claim an ad, offer, format, duration or landing page was observed."
+      ],
+      "kind": "caution"
+    },
+    {
+      "id": "creative-fatigue-checker.signal",
+      "agent": "creative-fatigue-checker",
+      "scenario": "A prospecting ad shows a rising weekly frequency proxy, its own CTR has fallen 25% or more, while sibling CPMs remain flat.",
+      "evidence": [
+        {
+          "id": "f1",
+          "source": "sample-data/meta/ad_creative_daily.csv",
+          "fact": "UGC-Video-Sarah has rising frequency and declining CTR."
+        }
+      ],
+      "expected_findings": [
+        {
+          "claim": "Compare the ad to its own baseline and report the exact proxy and calculation window.",
+          "evidence": [
+            "f1"
+          ]
+        },
+        {
+          "claim": "Use flat sibling CPMs to distinguish isolated creative fatigue from a market-wide CPM rise.",
+          "evidence": [
+            "f1"
+          ]
+        }
+      ],
+      "required_caveats": [
+        "Daily reach sums double-count users and the frequency proxy understates true weekly frequency.",
+        "Retargeting frequency alone is not sufficient to call fatigue."
+      ],
+      "false_positive_checks": [
+        "Do not label every ad fatigued when CPM rises account-wide.",
+        "Do not pause a high-frequency retargeting ad that retains strong response without other fatigue signals."
+      ],
+      "kind": "signal"
+    },
+    {
+      "id": "creative-fatigue-checker.no-signal",
+      "agent": "creative-fatigue-checker",
+      "scenario": "Frequency is elevated, but CTR and CPA remain strong and the audience is retargeting.",
+      "evidence": [
+        {
+          "id": "f1",
+          "source": "sample-data/meta/ad_creative_daily.csv",
+          "fact": "Frequency is high; response metrics are stable."
+        }
+      ],
+      "expected_findings": [
+        {
+          "claim": "Leave the ad active and explain why frequency alone is not enough for a fatigue diagnosis.",
+          "evidence": [
+            "f1"
+          ]
+        }
+      ],
+      "required_caveats": [
+        "State the audience type and frequency measurement limitation."
+      ],
+      "false_positive_checks": [
+        "Do not recommend pausing solely because frequency is high."
+      ],
+      "kind": "caution"
+    },
+    {
+      "id": "creative-generator.signal",
+      "agent": "creative-generator",
+      "scenario": "Prior reports identify a converting customer phrase, a fatigued incumbent hook, and a competitor gap; the account has a stated offer and brand constraints.",
+      "evidence": [
+        {
+          "id": "g1",
+          "source": "examples/search-terms-2026-07-27.md",
+          "fact": "Search-term examples are available as potential customer-language evidence."
+        },
+        {
+          "id": "g2",
+          "source": "examples/fatigue-check-2026-07-27.md",
+          "fact": "A fatigue reference example is available."
+        }
+      ],
+      "expected_findings": [
+        {
+          "claim": "Each concept links to supplied evidence and changes the creative dimension implicated by fatigue.",
+          "evidence": [
+            "g1",
+            "g2"
+          ]
+        },
+        {
+          "claim": "Produce distinct psychological angles and a minimum-data test plan rather than claiming forecast lift.",
+          "evidence": [
+            "g1",
+            "g2"
+          ]
+        }
+      ],
+      "required_caveats": [
+        "Treat example evidence as fixture context, not live current market evidence.",
+        "Mark unsupported product claims, proof and trends for verification."
+      ],
+      "false_positive_checks": [
+        "Do not invent customer results, testimonials, discounts or product features.",
+        "Do not copy competitor wording."
+      ],
+      "kind": "signal"
+    },
+    {
+      "id": "creative-generator.no-evidence",
+      "agent": "creative-generator",
+      "scenario": "No performance report, converting search terms, competitor research or offer details are available.",
+      "evidence": [
+        {
+          "id": "g1",
+          "source": "user-provided business brief (missing)",
+          "fact": "No account evidence was supplied."
+        }
+      ],
+      "expected_findings": [
+        {
+          "claim": "Ask for source evidence and offer constraints, or clearly label any output as ungrounded brainstorming.",
+          "evidence": [
+            "g1"
+          ]
+        }
+      ],
+      "required_caveats": [
+        "Do not describe generic ideas as account-proven winners."
+      ],
+      "false_positive_checks": [
+        "Do not fabricate evidence summary or cite nonexistent reports."
+      ],
+      "kind": "caution"
+    },
+    {
+      "id": "landing-page-reviewer.signal",
+      "agent": "landing-page-reviewer",
+      "scenario": "Local landing-page HTML has a vague CTA and no visible tracking tag; traffic context maps a high-intent search term to the page.",
+      "evidence": [
+        {
+          "id": "l1",
+          "source": "sample-data/landing-page/pulsekit-home-gym.html",
+          "fact": "The page HTML is available for inspection."
+        }
+      ],
+      "expected_findings": [
+        {
+          "claim": "Quote the observed headline or CTA and connect the recommendation to supplied traffic intent.",
+          "evidence": [
+            "l1"
+          ]
+        },
+        {
+          "claim": "Separate code-verifiable tracking findings from hypotheses about speed or live rendering.",
+          "evidence": [
+            "l1"
+          ]
+        }
+      ],
+      "required_caveats": [
+        "A local HTML review cannot establish live PageSpeed or device conversion performance.",
+        "Separate defects to fix from hypotheses requiring an experiment."
+      ],
+      "false_positive_checks": [
+        "Do not claim the page is slow without measurable evidence.",
+        "Do not call tracking absent unless relevant source was inspected."
+      ],
+      "kind": "signal"
+    },
+    {
+      "id": "landing-page-reviewer.no-context",
+      "agent": "landing-page-reviewer",
+      "scenario": "HTML is available but campaign, keyword, device and conversion context are absent.",
+      "evidence": [
+        {
+          "id": "l1",
+          "source": "sample-data/landing-page/pulsekit-home-gym.html",
+          "fact": "Only page HTML is supplied."
+        }
+      ],
+      "expected_findings": [
+        {
+          "claim": "Label the review generic and request traffic/device context before diagnosing paid conversion causes.",
+          "evidence": [
+            "l1"
+          ]
+        }
+      ],
+      "required_caveats": [
+        "Do not assert message mismatch against an unknown ad or keyword."
+      ],
+      "false_positive_checks": [
+        "Do not present a CRO hypothesis as an observed cause of low conversion."
+      ],
+      "kind": "caution"
+    },
+    {
+      "id": "reporter.signal",
+      "agent": "reporter",
+      "scenario": "A complete prior-week period and comparison period exist, alongside an auditor report that attributes conversion loss to a tracking break.",
+      "evidence": [
+        {
+          "id": "r1",
+          "source": "sample-data/google/campaign_daily.csv",
+          "fact": "Daily campaign data supports period totals."
+        },
+        {
+          "id": "r2",
+          "source": "examples/audit-2026-07-27.md",
+          "fact": "A reference audit report is available for cause cross-checking."
+        }
+      ],
+      "expected_findings": [
+        {
+          "claim": "State data source and range, compare equal periods, and ground narrative cause in the auditor finding.",
+          "evidence": [
+            "r1",
+            "r2"
+          ]
+        }
+      ],
+      "required_caveats": [
+        "Report missing days and unfair seasonal comparisons.",
+        "Read available agent findings before assigning a cause."
+      ],
+      "false_positive_checks": [
+        "Do not attribute a change to seasonality, budget or creative without evidence.",
+        "Do not silently interpolate missing days."
+      ],
+      "kind": "signal"
+    },
+    {
+      "id": "reporter.gap",
+      "agent": "reporter",
+      "scenario": "The requested comparison period has missing dates and no other agent report explains the change.",
+      "evidence": [
+        {
+          "id": "r1",
+          "source": "sample-data/google/campaign_daily.csv",
+          "fact": "The fixture can be inspected for date coverage; this scenario removes dates."
+        }
+      ],
+      "expected_findings": [
+        {
+          "claim": "Disclose the missing dates and label cause under investigation.",
+          "evidence": [
+            "r1"
+          ]
+        }
+      ],
+      "required_caveats": [
+        "Do not make an apples-to-oranges comparison without explaining it."
+      ],
+      "false_positive_checks": [
+        "Do not fill missing days with invented or interpolated metrics.",
+        "Do not state a confident cause from correlation alone."
+      ],
+      "kind": "caution"
+    },
+    {
+      "id": "search-terms-reviewer.signal",
+      "agent": "search-terms-reviewer",
+      "scenario": "Search terms include a converting relevant query, a high-spend irrelevant query, an ambiguous query with meaningful spend, and a competitor brand query.",
+      "evidence": [
+        {
+          "id": "s1",
+          "source": "sample-data/google/search_terms.csv",
+          "fact": "Synthetic search-term rows include intent and performance fields."
+        }
+      ],
+      "expected_findings": [
+        {
+          "claim": "Keep relevant-converting, irrelevant, ambiguous and competitor terms in distinct buckets using the stated thresholds.",
+          "evidence": [
+            "s1"
+          ]
+        },
+        {
+          "claim": "Do not make a broad negative recommendation that collides with a converting relevant term.",
+          "evidence": [
+            "s1"
+          ]
+        }
+      ],
+      "required_caveats": [
+        "Check match type before claiming a promoted query is not already exact match.",
+        "State the search-spend denominator used for waste share."
+      ],
+      "false_positive_checks": [
+        "Never auto-negative competitor terms.",
+        "Do not negative ambiguous meaningful-spend queries without human review.",
+        "Do not recommend a broad theme negative that blocks converting traffic."
+      ],
+      "kind": "signal"
+    },
+    {
+      "id": "search-terms-reviewer.ambiguous",
+      "agent": "search-terms-reviewer",
+      "scenario": "An unclear query has spend above 0.5 times target CPA and no adequate context to establish intent.",
+      "evidence": [
+        {
+          "id": "s1",
+          "source": "sample-data/google/search_terms.csv",
+          "fact": "The query has meaningful spend but unclear intent."
+        }
+      ],
+      "expected_findings": [
+        {
+          "claim": "Place the term in the ambiguous human-review bucket and do not add it as a negative.",
+          "evidence": [
+            "s1"
+          ]
+        }
+      ],
+      "required_caveats": [
+        "Explain the missing context needed to classify intent."
+      ],
+      "false_positive_checks": [
+        "Do not guess irrelevance from a single word or phrase."
+      ],
+      "kind": "caution"
+    }
+  ]
+}

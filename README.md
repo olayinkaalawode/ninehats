@@ -185,7 +185,7 @@ NineHats is an early-stage open-source project. Independent third-party adoption
 
 Contributions, bug reports and practical test cases are welcome. Please read **[CONTRIBUTING.md](CONTRIBUTING.md)** before opening an issue or pull request. The guide covers the development workflow, agent design expectations, data privacy and review checklist.
 
-For repeatable checks of the sample dataset, agents and orchestration skills, follow **[docs/testing-and-validation.md](docs/testing-and-validation.md)**. The current validation process is scenario-based and manual; the documented sample outputs are examples, not an independent accuracy benchmark.
+For deterministic fixture checks and the agent-specific evaluation rubric, see **[docs/testing-and-validation.md](docs/testing-and-validation.md)** and **[docs/agent-evaluation.md](docs/agent-evaluation.md)**. CI validates the rubric structure and evidence references; it does not invoke models or claim agent accuracy.
 
 ---
 

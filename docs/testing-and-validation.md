@@ -157,3 +157,8 @@ When opening an issue or pull request, include:
 - Any known limitation.
 
 Please use synthetic or anonymised data only. Never upload client account exports or credentials to demonstrate a bug.
+
+
+## Agent evaluation rubric
+
+Nine core-agent scenarios and a model-free rubric validator are documented in [docs/agent-evaluation.md](agent-evaluation.md). Run `python evaluations/validate_cases.py` to validate case coverage and evidence references. This checks the rubric, not model outputs; an actual agent invocation and a recorded manual review are required to make claims about model behaviour.

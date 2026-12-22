@@ -5,11 +5,17 @@ on:
     paths:
       - "scripts/generate_sample_data.py"
       - "tests/**"
+      - "evaluations/**"
+      - "agents/**"
+      - "docs/agent-evaluation.md"
       - ".github/workflows/sample-data-tests.yml"
   pull_request:
     paths:
       - "scripts/generate_sample_data.py"
       - "tests/**"
+      - "evaluations/**"
+      - "agents/**"
+      - "docs/agent-evaluation.md"
       - ".github/workflows/sample-data-tests.yml"
 
 permissions:
@@ -27,5 +33,8 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Run sample-data tests
+      - name: Run deterministic repository tests
         run: python -m unittest discover -s tests -v
+
+      - name: Validate agent evaluation rubric
+        run: python evaluations/validate_cases.py
